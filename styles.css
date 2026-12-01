@@ -857,3 +857,64 @@ body {
   .cinema-badges-stage { height: 58px; margin-bottom: 10px; }
   .sim-layer img { height: 23px; }
 }
+
+
+/* Page-Wide Subtle Color Scheme Adaptation (Same Layout & Geometry) */
+html[data-finish="platinum"] .chapter-dark {
+  background:
+    radial-gradient(920px 480px at 82% 18%, rgba(226, 232, 240, 0.08) 0%, transparent 62%),
+    radial-gradient(820px 460px at 14% 78%, rgba(148, 163, 184, 0.07) 0%, transparent 62%),
+    #050609;
+}
+html[data-finish="platinum"] .chapter-light {
+  background:
+    radial-gradient(960px 520px at 10% 15%, rgba(148, 163, 184, 0.14) 0%, transparent 62%),
+    radial-gradient(900px 500px at 90% 45%, rgba(100, 116, 139, 0.10) 0%, transparent 62%),
+    #f4f5f7;
+}
+html[data-finish="platinum"] .hero-gradient,
+html[data-finish="platinum"] .spec-big {
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 58%, #94a3b8 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+html[data-finish="platinum"] .eyebrow-light,
+html[data-finish="platinum"] .step-num,
+html[data-finish="platinum"] .btn-link-light { color: #cbd5e1; }
+
+html[data-finish="aurora"] .chapter-dark {
+  background:
+    radial-gradient(920px 480px at 82% 18%, rgba(56, 189, 248, 0.20) 0%, transparent 62%),
+    radial-gradient(820px 460px at 14% 78%, rgba(168, 85, 247, 0.18) 0%, transparent 62%),
+    #050812;
+}
+html[data-finish="aurora"] .chapter-light {
+  background:
+    radial-gradient(960px 520px at 10% 15%, rgba(56, 189, 248, 0.16) 0%, transparent 62%),
+    radial-gradient(900px 500px at 90% 45%, rgba(168, 85, 247, 0.14) 0%, transparent 62%),
+    #f3f6fc;
+}
+html[data-finish="aurora"] .hero-gradient {
+  background: linear-gradient(90deg, #f5f5f7 0%, #38bdf8 50%, #a855f7 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+html[data-finish="aurora"] .eyebrow-light,
+html[data-finish="aurora"] .step-num { color: #64d2ff; }
+
+html[data-finish="original"] .chapter-dark {
+  background:
+    radial-gradient(920px 480px at 18% 18%, rgba(255, 92, 68, 0.16) 0%, transparent 62%),
+    radial-gradient(820px 460px at 84% 78%, rgba(138, 68, 226, 0.18) 0%, transparent 62%),
+    #08060d;
+}
+html[data-finish="original"] .chapter-light {
+  background:
+    radial-gradient(960px 520px at 10% 15%, rgba(255, 92, 68, 0.12) 0%, transparent 62%),
+    radial-gradient(900px 500px at 90% 45%, rgba(138, 68, 226, 0.12) 0%, transparent 62%),
+    #f7f4f6;
+}
+html[data-finish="original"] .hero-gradient {
+  background: linear-gradient(90deg, #ff8a75 0%, #38bdf8 52%, #c084fc 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+html[data-finish="original"] .eyebrow-light,
+html[data-finish="original"] .step-num { color: #ff8a75; }

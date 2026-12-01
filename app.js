@@ -925,6 +925,7 @@ if (location.hash.startsWith("#theme=")) {
   function applyFinish(fin) {
     activeFinish = fin;
     hero.dataset.finish = fin;
+    document.documentElement.dataset.finish = fin;
     labelEl.textContent = NAMES[fin];
     pill.querySelectorAll(".finish-dot").forEach((d) => {
       d.classList.toggle("active", d.dataset.finish === fin);
