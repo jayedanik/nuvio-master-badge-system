@@ -941,3 +941,83 @@ html[data-finish="original"] .hero-gradient {
 }
 html[data-finish="original"] .eyebrow-light,
 html[data-finish="original"] .step-num { color: #ff8a75; }
+
+
+/* Full-Site Dark Mode Toggle & Light-Chapter Dark Overrides */
+.mode-toggle-btn {
+  width: 26px; height: 26px; border-radius: 50%; border: 0; padding: 0;
+  background: rgba(255, 255, 255, 0.06); color: #d1d1d6;
+  display: grid; place-items: center; cursor: pointer; flex-shrink: 0;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.mode-toggle-btn:hover { background: rgba(255, 255, 255, 0.14); color: #fff; transform: scale(1.08); }
+.mode-toggle-btn .icon-sun { display: none; }
+html[data-mode="dark"] .mode-toggle-btn { background: rgba(255, 255, 255, 0.14); color: #f5f5f7; }
+html[data-mode="dark"] .mode-toggle-btn .icon-moon { display: none; }
+html[data-mode="dark"] .mode-toggle-btn .icon-sun { display: block; }
+
+html[data-mode="dark"] .chapter-light {
+  background:
+    radial-gradient(960px 520px at 10% 15%, rgba(41, 151, 255, 0.12) 0%, transparent 62%),
+    radial-gradient(900px 500px at 90% 45%, rgba(175, 82, 222, 0.10) 0%, transparent 62%),
+    #07080d;
+  color: #f5f5f7;
+}
+html[data-mode="dark"][data-finish="platinum"] .chapter-light {
+  background:
+    radial-gradient(960px 520px at 10% 15%, rgba(226, 232, 240, 0.06) 0%, transparent 62%),
+    radial-gradient(900px 500px at 90% 45%, rgba(148, 163, 184, 0.05) 0%, transparent 62%),
+    #06070b;
+}
+html[data-mode="dark"][data-finish="obsidian"] .chapter-light {
+  background: #000000;
+}
+html[data-mode="dark"][data-finish="original"] .chapter-light {
+  background:
+    radial-gradient(960px 520px at 10% 15%, rgba(255, 92, 68, 0.10) 0%, transparent 62%),
+    radial-gradient(900px 500px at 90% 45%, rgba(138, 68, 226, 0.12) 0%, transparent 62%),
+    #08060d;
+}
+
+html[data-mode="dark"] .eyebrow-dark { color: #86868b; }
+html[data-mode="dark"] .section-intro h2,
+html[data-mode="dark"] .chapter-head h2,
+html[data-mode="dark"] .catalog-head h2,
+html[data-mode="dark"] .flag-info h3,
+html[data-mode="dark"] .card-title { color: #f5f5f7; }
+html[data-mode="dark"] .catalog-sub,
+html[data-mode="dark"] .flag-info p,
+html[data-mode="dark"] .card-desc,
+html[data-mode="dark"] .more-badges-text,
+html[data-mode="dark"] .empty-state { color: #a1a1a6; }
+
+html[data-mode="dark"] .flagship-stage,
+html[data-mode="dark"] .theme-card,
+html[data-mode="dark"] .sticky-toolbar-light,
+html[data-mode="dark"] .more-badges-bar {
+  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+html[data-mode="dark"] .flag-tab,
+html[data-mode="dark"] .pill,
+html[data-mode="dark"] .sort-select,
+html[data-mode="dark"] .search-inline input {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #e5e5ea;
+}
+html[data-mode="dark"] .flag-tab.active,
+html[data-mode="dark"] .pill.active {
+  background: #f5f5f7; border-color: #f5f5f7; color: #050609;
+}
+html[data-mode="dark"] .btn-dark {
+  background: #f5f5f7; color: #050609; border-color: #f5f5f7;
+}
+html[data-mode="dark"] .btn-dark:hover { background: #fff; }
+html[data-mode="dark"] .btn-outline-dark {
+  background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.20); color: #f5f5f7;
+}
+html[data-mode="dark"] .btn-outline-dark:hover { background: rgba(255, 255, 255, 0.14); }
+html[data-mode="dark"] .fav-btn { color: #a1a1a6; }
+html[data-mode="dark"] .fav-btn.saved { color: #ffd60a; }

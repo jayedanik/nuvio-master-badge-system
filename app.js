@@ -970,3 +970,23 @@ if (location.hash.startsWith("#theme=")) {
 
   applyFinish(activeFinish);
 })();
+
+
+/* ---------- Full-Site Dark Mode Toggle ---------- */
+(function initDarkModeToggle() {
+  const btn = document.getElementById("mode-toggle-btn");
+  if (!btn) return;
+  const savedMode = localStorage.getItem("nuvio_site_mode") || "light";
+  if (savedMode === "dark") document.documentElement.dataset.mode = "dark";
+
+  btn.addEventListener("click", () => {
+    const isDark = document.documentElement.dataset.mode === "dark";
+    if (isDark) {
+      delete document.documentElement.dataset.mode;
+      localStorage.setItem("nuvio_site_mode", "light");
+    } else {
+      document.documentElement.dataset.mode = "dark";
+      localStorage.setItem("nuvio_site_mode", "dark");
+    }
+  });
+})();
