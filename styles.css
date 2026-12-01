@@ -577,6 +577,17 @@ body {
 .card-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
 .card-actions .btn { flex: 1; }
 .empty-state { text-align: center; color: var(--ink-muted); padding: 48px 0; }
+.more-badges-bar {
+  margin-top: 34px; padding: 14px 20px; border-radius: 980px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px;
+  width: fit-content; margin-inline: auto;
+  background: rgba(255, 255, 255, 0.45); border: 1px solid rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05), inset 0 1px 0 #fff;
+}
+.more-badges-text { font-size: 0.88rem; font-weight: 500; color: #3a3a3c; }
+.footer-link { color: #a1a1a6; text-decoration: none; transition: color 0.16s ease; }
+.footer-link:hover { color: #f5f5f7; }
 
 /* Chapter 5 (Dark): Glass Import & FAQ */
 .install-section {
