@@ -948,16 +948,17 @@ if (location.hash.startsWith("#theme=")) {
     dot.addEventListener("click", (e) => {
       e.stopPropagation();
       dot.blur();
-      applyFinish(dot.dataset.finish);
-      // Show selected name briefly on touch devices, then auto-collapse cleanly
-      if (window.matchMedia("(hover: none)").matches) {
+      const isTouch = window.matchMedia("(hover: none)").matches;
+      if (isTouch && !pill.classList.contains("expanded")) {
+        // First tap on mobile opens the pill to reveal all 4 dots
         pill.classList.remove("force-collapsed");
         pill.classList.add("expanded");
         clearTimeout(collapseTimer);
-        collapseTimer = setTimeout(() => pill.classList.remove("expanded"), 1100);
-      } else {
-        collapseNow();
+        collapseTimer = setTimeout(() => pill.classList.remove("expanded"), 3500);
+        return;
       }
+      applyFinish(dot.dataset.finish);
+      collapseNow();
     });
   });
 
