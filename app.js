@@ -934,15 +934,8 @@ if (location.hash.startsWith("#theme=")) {
     window.dispatchEvent(new CustomEvent("nuvio:finishchange", { detail: fin }));
   }
 
-  function collapseNow() {
-    clearTimeout(collapseTimer);
-    pill.classList.remove("expanded");
-    pill.classList.add("force-collapsed");
-  }
-
   pill.querySelectorAll(".finish-dot").forEach((dot) => {
     dot.addEventListener("mouseenter", () => {
-      pill.classList.remove("force-collapsed");
       labelEl.textContent = NAMES[dot.dataset.finish];
     });
     dot.addEventListener("click", (e) => {
@@ -951,19 +944,17 @@ if (location.hash.startsWith("#theme=")) {
       const isTouch = window.matchMedia("(hover: none)").matches;
       if (isTouch && !pill.classList.contains("expanded")) {
         // First tap on mobile opens the pill to reveal all 4 dots
-        pill.classList.remove("force-collapsed");
         pill.classList.add("expanded");
         clearTimeout(collapseTimer);
         collapseTimer = setTimeout(() => pill.classList.remove("expanded"), 3500);
         return;
       }
       applyFinish(dot.dataset.finish);
-      collapseNow();
+      if (isTouch) {
+        clearTimeout(collapseTimer);
+        collapseTimer = setTimeout(() => pill.classList.remove("expanded"), 260);
+      }
     });
-  });
-
-  pill.addEventListener("mouseenter", () => {
-    pill.classList.remove("force-collapsed");
   });
 
   pill.addEventListener("mouseleave", () => {
